@@ -8,7 +8,7 @@
 
 \- \[x] Install Git and configure identity
 
-\- \[ ] Make first commit from the terminal
+\- \[x] Make first commit from the terminal
 
 \- \[ ] Add first study note
 
